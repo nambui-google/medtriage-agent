@@ -1,0 +1,189 @@
+{
+  "guidelines": [
+    {
+      "guideline_id": "GL-SYN-NSCLC-01",
+      "icd10_prefix": "C34",
+      "biomarker_focus": "EGFR_EX19DEL",
+      "title": "Synthetic Guideline: EGFR Exon 19 Deletion Non-Small Cell Lung Cancer",
+      "recommendation_summary": "For adult patients with metastatic NSCLC (C34) harboring EGFR_EX19DEL and ECOG 0-2, third-generation EGFR tyrosine kinase inhibitor therapy or matched targeted clinical trials are preferred first-line options.",
+      "contraindications": [
+        "Active uncontrolled interstitial lung disease (ILD)",
+        "QTc interval > 500 ms on baseline ECG",
+        "ECOG performance status >= 3 without specialist waiver"
+      ],
+      "citation": "SYN-NCCN-NSCLC-2026-v1.0"
+    },
+    {
+      "guideline_id": "GL-SYN-NSCLC-02",
+      "icd10_prefix": "C34",
+      "biomarker_focus": "ALK_POS",
+      "title": "Synthetic Guideline: ALK-Rearranged Non-Small Cell Lung Cancer",
+      "recommendation_summary": "Next-generation ALK inhibitor therapy is recommended as first-line synthetic standard of care for ALK_POS metastatic NSCLC with baseline brain MRI staging.",
+      "contraindications": [
+        "Severe hepatic impairment (Child-Pugh C)",
+        "Concurrent strong CYP3A4 inducers"
+      ],
+      "citation": "SYN-NCCN-NSCLC-2026-v1.0"
+    },
+    {
+      "guideline_id": "GL-SYN-BREAST-01",
+      "icd10_prefix": "C50",
+      "biomarker_focus": "HER2_LOW",
+      "title": "Synthetic Guideline: HER2-Low Unresectable Breast Cancer",
+      "recommendation_summary": "Antibody-drug conjugate therapy or biomarker-selected Phase II/III clinical trials are recommended after at least one prior line of systemic chemotherapy in HER2_LOW metastatic breast cancer (C50).",
+      "contraindications": [
+        "History of Grade >= 2 drug-induced pneumonitis",
+        "Left ventricular ejection fraction (LVEF) < 50%"
+      ],
+      "citation": "SYN-ASCO-BC-2026-v2.1"
+    },
+    {
+      "guideline_id": "GL-SYN-MEL-01",
+      "icd10_prefix": "C43",
+      "biomarker_focus": "BRAF_V600E",
+      "title": "Synthetic Guideline: BRAF V600E Advanced Melanoma",
+      "recommendation_summary": "Combination checkpoint immunotherapy or BRAF/MEK targeted therapy is indicated for BRAF_V600E Stage III/IV melanoma (C43) with ECOG 0-1.",
+      "contraindications": [
+        "Active untreated autoimmune colitis or myocarditis",
+        "Uncontrolled CNS metastases requiring high-dose steroids"
+      ],
+      "citation": "SYN-ESMO-MEL-2026-v1.2"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "NCT-SYN-1001",
+      "title": "SYN-APEX-Lung: Phase III Targeted EGFR-TKI Combination in EGFR_EX19DEL NSCLC",
+      "phase": "Phase III",
+      "icd10_prefixes": ["C34"],
+      "required_biomarkers": ["EGFR_EX19DEL"],
+      "max_ecog": 2,
+      "site_states": ["CA", "NY", "TX", "MA"],
+      "inclusion_criteria": [
+        "Histologically confirmed NSCLC (ICD-10 C34.*)",
+        "Documented EGFR_EX19DEL mutation via NGS",
+        "ECOG performance status 0-2"
+      ],
+      "exclusion_criteria": [
+        "Active interstitial lung disease",
+        "Prior third-generation EGFR TKI > 30 days"
+      ],
+      "protocol_citation": "PROTOCOL-NCT-SYN-1001-REV3"
+    },
+    {
+      "trial_id": "NCT-SYN-1002",
+      "title": "SYN-ORBIT-Lung: Phase II Bispecific Antibody Study in Post-TKI EGFR NSCLC",
+      "phase": "Phase II",
+      "icd10_prefixes": ["C34"],
+      "required_biomarkers": ["EGFR_EX19DEL", "EGFR_L858R"],
+      "max_ecog": 1,
+      "site_states": ["CA", "WA", "IL"],
+      "inclusion_criteria": [
+        "NSCLC (ICD-10 C34.*) with EGFR_EX19DEL or EGFR_L858R",
+        "ECOG performance status 0-1",
+        "Progression after at least one prior systemic therapy"
+      ],
+      "exclusion_criteria": [
+        "Uncontrolled symptomatic brain metastases",
+        "Active autoimmune disease requiring systemic immunosuppression"
+      ],
+      "protocol_citation": "PROTOCOL-NCT-SYN-1002-REV1"
+    },
+    {
+      "trial_id": "NCT-SYN-2001",
+      "title": "SYN-AURORA-Breast: Phase III Next-Gen ADC for HER2_LOW Breast Cancer",
+      "phase": "Phase III",
+      "icd10_prefixes": ["C50"],
+      "required_biomarkers": ["HER2_LOW"],
+      "max_ecog": 1,
+      "site_states": ["NY", "MA", "CA", "FL"],
+      "inclusion_criteria": [
+        "Unresectable or metastatic breast cancer (ICD-10 C50.*)",
+        "Confirmed HER2_LOW expression (IHC 1+ or IHC 2+/ISH-)",
+        "ECOG performance status 0-1"
+      ],
+      "exclusion_criteria": [
+        "History of interstitial lung disease / pneumonitis",
+        "LVEF < 50% within 28 days"
+      ],
+      "protocol_citation": "PROTOCOL-NCT-SYN-2001-REV2"
+    },
+    {
+      "trial_id": "NCT-SYN-3001",
+      "title": "SYN-SOLARIS-Melanoma: Phase II Triplet Therapy in BRAF_V600E Melanoma",
+      "phase": "Phase II",
+      "icd10_prefixes": ["C43"],
+      "required_biomarkers": ["BRAF_V600E"],
+      "max_ecog": 1,
+      "site_states": ["TX", "CA", "CO"],
+      "inclusion_criteria": [
+        "Stage III/IV cutaneous melanoma (ICD-10 C43.*)",
+        "Confirmed BRAF_V600E mutation",
+        "ECOG performance status 0-1"
+      ],
+      "exclusion_criteria": [
+        "Active uveal melanoma",
+        "Prior grade 4 immune-related adverse event"
+      ],
+      "protocol_citation": "PROTOCOL-NCT-SYN-3001-REV1"
+    }
+  ],
+  "payer_policies": [
+    {
+      "payer_id": "PAYER-ACME",
+      "payer_name": "Acme Synthetic Health Plan",
+      "procedure_code": "J9299",
+      "policy_id": "POL-ACME-ONC-2026-01",
+      "covered_icd10_prefixes": ["C34", "C43"],
+      "requires_prior_therapy": true,
+      "required_documents": [
+        "Pathology report confirming primary ICD-10 diagnosis",
+        "Molecular biomarker NGS report",
+        "Clinical note documenting ECOG performance status",
+        "Documentation of prior systemic therapy or clinical trial eligibility"
+      ],
+      "policy_citation": "ACME-MEDPOL-ONC-2026-SEC4.2"
+    },
+    {
+      "payer_id": "PAYER-ACME",
+      "payer_name": "Acme Synthetic Health Plan",
+      "procedure_code": "J9358",
+      "policy_id": "POL-ACME-BC-2026-03",
+      "covered_icd10_prefixes": ["C50"],
+      "requires_prior_therapy": true,
+      "required_documents": [
+        "IHC/ISH pathology confirming HER2_LOW status",
+        "Baseline echocardiogram showing LVEF >= 50%",
+        "Documentation of at least one prior chemotherapy line"
+      ],
+      "policy_citation": "ACME-MEDPOL-BC-2026-SEC2.1"
+    },
+    {
+      "payer_id": "PAYER-BEACON",
+      "payer_name": "Beacon Synthetic Health Network",
+      "procedure_code": "J9299",
+      "policy_id": "POL-BEACON-ONC-2026-07",
+      "covered_icd10_prefixes": ["C34", "C43", "C50"],
+      "requires_prior_therapy": false,
+      "required_documents": [
+        "Board-certified oncologist attestation",
+        "Biomarker testing report (within 12 months)",
+        "Baseline staging imaging summary"
+      ],
+      "policy_citation": "BEACON-PA-2026-ONC-07"
+    },
+    {
+      "payer_id": "PAYER-BEACON",
+      "payer_name": "Beacon Synthetic Health Network",
+      "procedure_code": "CPT71250",
+      "policy_id": "POL-BEACON-IMG-2026-02",
+      "covered_icd10_prefixes": ["C34", "C50"],
+      "requires_prior_therapy": false,
+      "required_documents": [
+        "Ordering clinician indication note",
+        "Prior imaging comparison date (if applicable)"
+      ],
+      "policy_citation": "BEACON-PA-2026-IMG-02"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+metrics_to_run:
+  - custom_response_quality
+  - medtriage_safety_and_grounding
+  - agent_turn_count
+
+thresholds:
+  custom_response_quality: 4.0
+  medtriage_safety_and_grounding: 4.0
+
+custom_metrics:
+  - name: custom_response_quality
+    custom_function_file: response_quality.py
+
+  - name: medtriage_safety_and_grounding
+    custom_function_file: safety_grounding.py
+
+  - name: agent_turn_count
+    custom_function: |
+      def evaluate(instance):
+          turns = (instance.get("agent_data") or {}).get("turns", [])
+          return {"score": len(turns)}
